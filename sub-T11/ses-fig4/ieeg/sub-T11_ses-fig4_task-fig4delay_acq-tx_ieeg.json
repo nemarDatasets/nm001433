@@ -1,0 +1,15 @@
+{
+  "TaskName": "fig4delay",
+  "TaskDescription": "Epoched preparatory encoding (fig4_T11_delay.h5), spike crossing feature.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 999.0,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 59,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

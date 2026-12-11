@@ -1,0 +1,15 @@
+{
+  "TaskName": "fig3delay",
+  "TaskDescription": "Concatenated trial-epoch cursor trajectories for fig3_T16_delay.h5 (MISC channels).",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 1881.0,
+  "RecordingType": "continuous",
+  "iEEGReference": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 2
+}

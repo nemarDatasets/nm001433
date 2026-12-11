@@ -1,0 +1,15 @@
+{
+  "TaskName": "fig2move",
+  "TaskDescription": "Epoched preparatory encoding (fig2_T11_move.h5), spike crossing feature.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 934.5,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 60,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

@@ -1,0 +1,15 @@
+{
+  "TaskName": "fig1delay",
+  "TaskDescription": "Epoched preparatory encoding (fig1_T11_delay.h5), SBP feature.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 798.0,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 58,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

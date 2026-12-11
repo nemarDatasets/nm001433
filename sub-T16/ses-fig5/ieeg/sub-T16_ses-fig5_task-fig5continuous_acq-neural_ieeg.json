@@ -1,0 +1,15 @@
+{
+  "TaskName": "fig5continuous",
+  "TaskDescription": "Continuous closed-loop preparatory control (fig5_T16_continuous.h5).",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 239.1,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 512,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

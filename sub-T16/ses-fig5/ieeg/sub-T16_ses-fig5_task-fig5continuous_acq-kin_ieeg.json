@@ -1,0 +1,15 @@
+{
+  "TaskName": "fig5continuous",
+  "TaskDescription": "Continuous cursor/control kinematics for fig5continuous (MISC channels).",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 239.1,
+  "RecordingType": "continuous",
+  "iEEGReference": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 5
+}

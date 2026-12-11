@@ -1,0 +1,15 @@
+{
+  "TaskName": "fig1move",
+  "TaskDescription": "Concatenated trial-epoch cursor trajectories for fig1_T5_move.h5 (MISC channels).",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 1197.0,
+  "RecordingType": "continuous",
+  "iEEGReference": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 2
+}

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Preparatory encoding of intended movement in human motor cortex and implications for brain-computer interfaces",
-  "description": "This BIDS derivative dataset contains preprocessed intracortical Utah-array neural features (spike-band power and threshold crossings) and cursor trajectories from three BrainGate2 clinical trial participants (T5, T11, T16). Recordings were made during delayed and continuous attempted movement tasks to study preparatory encoding of intended movement in human motor cortex and its implications for brain-computer interfaces. The data comprise 42 neural recordings totaling about 7.9 hours, converted from the original Dryad deposit.",
-  "methods_description": "Intracortical Utah-array recordings from BrainGate2 participants were binned into spike-band power and threshold-crossing features and paired with cursor kinematics during delayed and continuous attempted movement tasks. The original HDF5 files were exported to BrainVision format in BIDS ieeg layout, with cursor trajectories stored as MISC channels.",
+  "description": "This BIDS derivative dataset contains preprocessed intracortical Utah-array neural features (spike-band power and threshold crossings) and cursor trajectories from three BrainGate2 clinical trial participants (T5, T11, T16). Recordings were collected during delayed and continuous attempted movement tasks to study preparatory encoding of intended movement in human motor cortex. The data support analyses relevant to brain-computer interface design.",
+  "methods_description": "Intracortical Utah-array recordings and cursor kinematics from BrainGate2 participants were binned into spike-band power and threshold crossing features and exported to BrainVision iEEG format, with cursor trajectories stored as MISC channels. The dataset includes 42 neural recordings totaling about 7.9 unique hours.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -148,7 +148,7 @@
       "term": "BrainGate2"
     },
     {
-      "term": "spike-band power"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -195,5 +195,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "72d282e57bd90bcfdbb151fb98fe6be66970aa33e3345a8d72a95ccc9746b6fb"
+  "source_hash": "60befd8dd0fccf96c0c2d6bf3dab48d9560d9de2caf044cd4151b6206381ddfe"
 }

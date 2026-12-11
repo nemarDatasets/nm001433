@@ -1,0 +1,198 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Rigotti-Thompson, Mattia": {
+      "orcid": "0009-0001-7298-274X",
+      "affiliations": [
+        {
+          "name": "Emory University",
+          "identifier": "https://ror.org/03czfpz43",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Georgia Institute of Technology",
+          "identifier": "https://ror.org/01zkghx44",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Nason-Tomaszewski, Samuel": {
+      "orcid": "0000-0002-7127-0986"
+    },
+    "Bechefsky, Payton": {
+      "orcid": "0009-0004-3115-7251"
+    },
+    "Acosta, Alexander": {
+      "orcid": "0009-0007-0352-8029",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hahn, Nick": {
+      "orcid": "0009-0004-1663-2018",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Avansino, Donald": {
+      "orcid": "0000-0002-7974-0153",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Richards, Brice": {},
+    "Nicolas, Claire": {
+      "orcid": "0000-0002-7761-3943"
+    },
+    "Ali, Yahia": {
+      "orcid": "0000-0001-8618-3837",
+      "affiliations": [
+        {
+          "name": "Emory University",
+          "identifier": "https://ror.org/03czfpz43",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Georgia Institute of Technology",
+          "identifier": "https://ror.org/01zkghx44",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Henderson, Jaimie": {
+      "orcid": "0000-0002-3276-2267",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hochberg, Leigh": {
+      "orcid": "0000-0003-0261-2273",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "AuYong, Nicholas": {
+      "orcid": "0000-0002-7898-7832"
+    },
+    "Pandarinath, Chethan": {
+      "orcid": "0000-0003-1241-1432",
+      "affiliations": [
+        {
+          "name": "Emory University",
+          "identifier": "https://ror.org/03czfpz43",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Georgia Institute of Technology",
+          "identifier": "https://ror.org/01zkghx44",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.brv15dvr9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cub.2026.07.040",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.09.24.678356",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001433",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001433",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Preparatory encoding of intended movement in human motor cortex and implications for brain-computer interfaces",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "683 MB (129 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracortical Utah-array recordings from motor cortex of three BrainGate2 clinical trial participants (T5, T11, T16) performing delayed and continuous attempted movement tasks. The dataset contains binned spike-band power and threshold crossings with simultaneous cursor kinematics, converted to BIDS iEEG format. It supports investigation of preparatory encoding of intended movement and its implications for brain-computer interface design.",
+  "methods_description": "Neural activity was recorded with intracortical Utah arrays in participants enrolled in the BrainGate2 clinical trial during attempted movement tasks. Spike-band power and threshold crossings were binned and exported to BrainVision format alongside cursor trajectory channels.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "movement preparation"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
+  "source_hash": "5548973a6b43d042bbd3e4113a96b342f494126ef0cf81a74fb31e869dcd433a"
+}

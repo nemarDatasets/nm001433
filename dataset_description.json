@@ -32,7 +32,7 @@
   "SourceDatasets": [
     {
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.brv15dvr9",
-      "DOI": "doi:10.5061/dryad.brv15dvr9",
+      "DOI": "10.5061/dryad.brv15dvr9",
       "Version": "3"
     }
   ],

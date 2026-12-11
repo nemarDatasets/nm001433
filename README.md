@@ -1,5 +1,9 @@
 # Data from: Preparatory encoding of intended movement in human motor cortex and implications for brain-computer interfaces
 
+## What This Dataset Is
+
+This BIDS `ieeg` derivative dataset contains preprocessed intracortical Utah-array neural features and cursor trajectories across BrainGate2 participants.
+
 ## Source & License
 
 - **Dryad Upstream**: `10.5061/dryad.brv15dvr9` (Version `3`, https://datadryad.org/dataset/doi:10.5061/dryad.brv15dvr9) — **License: `CC0-1.0`**

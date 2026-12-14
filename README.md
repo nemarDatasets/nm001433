@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001433-blue)](https://doi.org/10.82901/nemar.nm001433)
+
 # Data from: Preparatory encoding of intended movement in human motor cortex and implications for brain-computer interfaces
 
 ## What This Dataset Is

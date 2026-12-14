@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Preparatory encoding of intended movement in human motor cortex and implications for brain-computer interfaces",
-  "description": "This BIDS derivative dataset contains preprocessed intracortical Utah-array neural features (spike-band power and threshold crossings) and cursor trajectories from three BrainGate2 clinical trial participants (T5, T11, T16). Recordings were collected during delayed and continuous attempted movement tasks to study preparatory encoding of intended movement in human motor cortex. The data support analyses relevant to brain-computer interface design.",
-  "methods_description": "Intracortical Utah-array recordings and cursor kinematics from BrainGate2 participants were binned into spike-band power and threshold crossing features and exported to BrainVision iEEG format, with cursor trajectories stored as MISC channels. The dataset includes 42 neural recordings totaling about 7.9 unique hours.",
+  "description": "This BIDS derivative dataset contains preprocessed intracortical Utah-array neural features (spike-band power and threshold crossings) and cursor trajectories from three BrainGate2 clinical trial participants. Recordings were made during delayed and continuous attempted-movement tasks to study preparatory encoding of intended movement in human motor cortex. The data support analyses relevant to the design of brain-computer interfaces.",
+  "methods_description": "Intracortical Utah-array recordings and cursor kinematics from three BrainGate2 participants (T5, T11, T16) were converted from HDF5 to BrainVision ieeg format. Neural features were binned spike-band power (sbp) and threshold crossings (tx), accompanied by cursor trajectories stored as MISC channels. The dataset has 42 neural recordings totaling about 7.9 hours.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -146,9 +146,6 @@
     },
     {
       "term": "BrainGate2"
-    },
-    {
-      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -193,7 +190,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "60befd8dd0fccf96c0c2d6bf3dab48d9560d9de2caf044cd4151b6206381ddfe"
+  "source_hash": "205db3fc6dc08bf1b41bdc2253d565f2de9c0a95cf9ebde07f8b13b1b566c0e2"
 }
